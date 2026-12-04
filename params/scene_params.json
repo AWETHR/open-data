@@ -1,0 +1,47 @@
+{
+  "classes": [
+    "default",
+    "city",
+    "riverside",
+    "seaside",
+    "park",
+    "forest",
+    "mountain",
+    "field"
+  ],
+  "index": "((ny-1)*149 + (nx-1))*25 + y*5 + x  (x, y 0..4 from west, south)",
+  "grid": {
+    "nx": 149,
+    "ny": 253,
+    "sub": 5,
+    "pixels_per_km": 5,
+    "note": "KMA 5 km Lambert grid, each cell split 5 x 5 (~1 km); WGS84 -> Tokyo datum -> Lambert, as in the script"
+  },
+  "params": {
+    "coast_buffer_m": 150,
+    "seaside_share": 0.08,
+    "water_buffer_m": 0,
+    "lake_min_km2": 0.1,
+    "riverside_share": 0.15,
+    "park_share": 0.3,
+    "city_share": 0.25,
+    "building_pixel_share": 0.05,
+    "mountain_relief_m": 200,
+    "mountain_mean_m": 250,
+    "mountain_forest_share": 0.3,
+    "mountain_high_m": 800,
+    "covered_km": 3,
+    "forest_share": 0.5,
+    "field_share": 0.4
+  },
+  "counts": {
+    "default": 859437,
+    "city": 4176,
+    "riverside": 4041,
+    "seaside": 11613,
+    "park": 142,
+    "forest": 29937,
+    "mountain": 29401,
+    "field": 3678
+  }
+}
